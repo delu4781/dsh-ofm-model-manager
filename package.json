@@ -50,7 +50,7 @@
     "dsh": ">=0.2.0-rc.1"
   },
   "peerDependencies": {
-    "@deepseek-ai/schemastery": "*"
+    "@deepseek-ai/schemastery": "^3.18.5"
   },
   "peerDependenciesMeta": {
     "@deepseek-ai/schemastery": {
